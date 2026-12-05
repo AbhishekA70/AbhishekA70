@@ -1,6 +1,6 @@
 <!-- Animated Wave Header -->
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/AbhishekA70/AbhishekA70@2c995fd/header.svg" width="100%" alt="Abhishek Kumar Banner" />
+  <img src="https://cdn.jsdelivr.net/gh/AbhishekA70/AbhishekA70@main/header.svg?v=5" width="100%" alt="Abhishek Kumar Banner" />
 </p>
 
 <!-- Typing Animation -->
@@ -63,5 +63,5 @@
 
 <!-- Animated Wave Footer -->
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/AbhishekA70/AbhishekA70@2c995fd/footer.svg" width="100%" alt="Footer Wave" />
+  <img src="https://cdn.jsdelivr.net/gh/AbhishekA70/AbhishekA70@main/footer.svg?v=5" width="100%" alt="Footer Wave" />
 </p>

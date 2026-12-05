@@ -1,6 +1,6 @@
 <!-- Animated Wave Header -->
 <p align="center">
-  <img src="./header.svg" width="100%" alt="Abhishek Kumar Banner" />
+  <img src="https://cdn.jsdelivr.net/gh/AbhishekA70/AbhishekA70@2c995fd/header.svg" width="100%" alt="Abhishek Kumar Banner" />
 </p>
 
 <!-- Typing Animation -->
@@ -55,13 +55,13 @@
 ### Contribution Snake
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbhishekA70/AbhishekA70/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbhishekA70/AbhishekA70/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/AbhishekA70/AbhishekA70/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/AbhishekA70/AbhishekA70@output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/AbhishekA70/AbhishekA70@output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution snake animation" src="https://cdn.jsdelivr.net/gh/AbhishekA70/AbhishekA70@output/github-contribution-grid-snake.svg" />
   </picture>
 </p>
 
 <!-- Animated Wave Footer -->
 <p align="center">
-  <img src="./footer.svg" width="100%" alt="Footer Wave" />
+  <img src="https://cdn.jsdelivr.net/gh/AbhishekA70/AbhishekA70@2c995fd/footer.svg" width="100%" alt="Footer Wave" />
 </p>

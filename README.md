@@ -1,12 +1,12 @@
-<!-- Animated Wave Header -->
+<!-- Animated Banner Title -->
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/AbhishekA70/AbhishekA70@main/header.svg?v=5" width="100%" alt="Abhishek Kumar Banner" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=38&duration=4000&pause=2000&color=38BDF8&center=true&vCenter=true&width=750&height=70&lines=Hi%2C+I'm+Abhishek+Kumar+%F0%9F%91%8B" alt="Abhishek Kumar" />
 </p>
 
-<!-- Typing Animation -->
+<!-- Animated Role Subtitle -->
 <p align="center">
   <a href="https://github.com/AbhishekA70">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+Full-Stack+Web+%26+Flutter+Applications;Designing+Custom+ESP32+%26+KiCad+Hardware+Systems;Exploring+Cloud%2C+Networking+%26+Self-Hosted+Infrastructure;MCA+Student+%E2%80%A2+Ranchi%2C+India" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=94A3B8&center=true&vCenter=true&width=750&lines=Full-Stack+Web+%26+Flutter+Developer;Custom+ESP32+%26+KiCad+Hardware+Builder;Cloud%2C+Networking+%26+Self-Hosted+Infrastructure;MCA+Student+%E2%80%A2+Ranchi%2C+India" alt="Typing SVG" />
   </a>
 </p>
 
@@ -59,9 +59,4 @@
     <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/AbhishekA70/AbhishekA70@output/github-contribution-grid-snake.svg" />
     <img alt="GitHub contribution snake animation" src="https://cdn.jsdelivr.net/gh/AbhishekA70/AbhishekA70@output/github-contribution-grid-snake.svg" />
   </picture>
-</p>
-
-<!-- Animated Wave Footer -->
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/AbhishekA70/AbhishekA70@main/footer.svg?v=5" width="100%" alt="Footer Wave" />
 </p>
